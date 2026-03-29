@@ -171,7 +171,7 @@ Located in `src/optimization/proximal_gradient.py`:
 Located in `src/rendering/gaussian_renderer.py`:
 
 - Implements $R^{*}:L^{2}(\Omega )  \to \mathbb{R} ^{3N}$  via `compute_adjoint()`
-- Verifies strong monotonicity: \mu (\theta _{g})=\lambda _{min}(R^{*}R)>0 
+- Verifies strong monotonicity: $\mu (\theta _{g})=\lambda _{min}(R^{*}R)>0 $
 
 ## Citation
 
