@@ -1,0 +1,51 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+*.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# 虚拟环境
+venv/
+ENV/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 数据和模型（关键！）
+data/
+*.zip
+*.pth
+*.ckpt
+output/
+results/
+eval_results/
+experiments/results/
+
+# 日志
+*.log
+wandb/
+tensorboard/
+
+# OS
+.DS_Store
+Thumbs.db
